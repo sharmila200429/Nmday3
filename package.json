@@ -3,13 +3,24 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "description": "",
+  "description": "Node.js Express Student Management REST API",
   "dependencies": {
-    "express": "^5.2.1"
-  }
+    "cors": "^2.8.5",
+    "express": "^5.2.1",
+    "mongoose": "^9.1.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sharmila200429/Nmday3.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sharmila200429/Nmday3/issues"
+  },
+  "homepage": "https://github.com/sharmila200429/Nmday3#readme"
 }
